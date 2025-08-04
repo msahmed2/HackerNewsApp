@@ -1,0 +1,6 @@
+@HackerNewsApi.Server_HostAddress = http://localhost:5184
+
+GET {{HackerNewsApi.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

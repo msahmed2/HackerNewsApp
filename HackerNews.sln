@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35728.132 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HackerNewsApi", "HackerNews.Server\HackerNewsApi.csproj", "{9AA78F51-20EF-4892-A811-F04CC5F4539C}"
+EndProject
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "HackerNews.client", "HackerNews.client\HackerNews.client.esproj", "{545C579C-2F0E-4283-A261-18D1A49590EB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HackerNewsApi.Tests", "HackerNewsApiTest\HackerNewsApi.Tests.csproj", "{7739B875-3A2E-4D39-A745-CA549C28E0EC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9AA78F51-20EF-4892-A811-F04CC5F4539C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9AA78F51-20EF-4892-A811-F04CC5F4539C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9AA78F51-20EF-4892-A811-F04CC5F4539C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9AA78F51-20EF-4892-A811-F04CC5F4539C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{545C579C-2F0E-4283-A261-18D1A49590EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{545C579C-2F0E-4283-A261-18D1A49590EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{545C579C-2F0E-4283-A261-18D1A49590EB}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{545C579C-2F0E-4283-A261-18D1A49590EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{545C579C-2F0E-4283-A261-18D1A49590EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{545C579C-2F0E-4283-A261-18D1A49590EB}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{7739B875-3A2E-4D39-A745-CA549C28E0EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7739B875-3A2E-4D39-A745-CA549C28E0EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7739B875-3A2E-4D39-A745-CA549C28E0EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7739B875-3A2E-4D39-A745-CA549C28E0EC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

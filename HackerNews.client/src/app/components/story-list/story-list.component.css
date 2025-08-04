@@ -1,0 +1,27 @@
+.custom-paginator-container {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px;
+  background-color: #f9f9f9;
+}
+
+::ng-deep .mat-paginator-container {
+  font-size: 14px;
+  align-items: center;
+  gap: 16px;
+}
+
+::ng-deep .mat-paginator-page-size {
+  margin-right: 12px;
+}
+
+::ng-deep .mat-select-trigger {
+  background-color: white;
+  border-radius: 4px;
+  padding: 2px 8px;
+}
+
+::ng-deep .mat-paginator-range-label {
+  font-weight: bold;
+  color: #333;
+}

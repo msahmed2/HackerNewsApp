@@ -1,0 +1,11 @@
+<app-loader [show]="isLoading"></app-loader>
+<div *ngIf="!isLoading">
+  <mat-card *ngFor="let story of stories">
+    <mat-card-title>
+      <a *ngIf="story.url" [href]="story.url" target="_blank">{{ story.title }}</a>
+      <span *ngIf="!story.url">{{ story.title }}</span>
+    </mat-card-title>
+    <mat-card-subtitle>By {{ story.by }} | {{ story.time | date:'medium' }}</mat-card-subtitle>
+  </mat-card>  
+    <mat-paginator [length]="totalStories" [pageSize]="pageSize" [pageSizeOptions]="[5, 10, 20]" (page)="onPageChange($event)"></mat-paginator>  
+</div>
